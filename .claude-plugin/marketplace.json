@@ -1,0 +1,15 @@
+{
+  "name": "crutek-tape-tint",
+  "description": "Tape with tint for Claude Code, by CruTek. Mac only.",
+  "owner": {
+    "name": "CruTek"
+  },
+  "plugins": [
+    {
+      "name": "tape-tint",
+      "source": "./",
+      "license": "MIT",
+      "description": "Mac only. Tape plus a terminal background tinted to match the strip."
+    }
+  ]
+}

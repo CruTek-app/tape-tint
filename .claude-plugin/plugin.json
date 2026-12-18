@@ -1,0 +1,41 @@
+{
+  "name": "tape-tint",
+  "displayName": "Tape with tint by CruTek",
+  "version": "1.1.0",
+  "author": {
+    "name": "CruTek"
+  },
+  "license": "MIT",
+  "description": "Mac only. Tape, the slim strip above the prompt, plus a terminal background tinted to match: green, yellow or red.",
+  "keywords": [
+    "usage",
+    "context",
+    "prompt cache",
+    "limits",
+    "background"
+  ],
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "chatFull": {
+      "type": "number",
+      "title": "Chat bar is full at (tokens)",
+      "description": "The chat size that reads 100%. If the model's own window is smaller, the window is used.",
+      "default": 500000,
+      "min": 10000
+    },
+    "redAbove": {
+      "type": "number",
+      "title": "Red above (tokens)",
+      "description": "Time to compact. Above this many tokens the tape turns red.",
+      "default": 400000,
+      "min": 1000
+    },
+    "yellowFrom": {
+      "type": "number",
+      "title": "Yellow from (tokens)",
+      "description": "From this many tokens the tape turns yellow. Below it the tape is green.",
+      "default": 300000,
+      "min": 1000
+    }
+  }
+}
